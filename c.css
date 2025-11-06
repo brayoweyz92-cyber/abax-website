@@ -1,0 +1,232 @@
+•{
+  Margin: 0;
+  Padding: 0;
+  Box-sizing: border-box;
+  Font-family: 'Poppins', sans-serif;
+}
+
+Body {
+  background-image:url(abstract-wave-line-pattern-on-dark-blue-background-futuristic-technology-concept-suit-for-banner-poster-cover-brochure-flyer-website-free-vector.jpg);
+  Color: #333;
+}
+table{
+  background-color:rgb(87, 8, 8);
+  border-color: #000;
+  color: #a8d0eb;
+
+}
+th{
+  color:#a8d0eb;
+}
+tr{
+  text-align: center;
+  color: #a8d0eb;
+}
+.about{
+  color: #a8d0eb;
+}
+Header {
+  Background: #2c3e50;
+  Color: #fff;
+  Display: flex;
+  Justify-content: space-between;
+  Align-items: center;
+  Padding: 15px 30px;
+  Position: sticky;
+  Top: 0;
+  z-index: 10;
+}
+.logo{
+  text-shadow: 3px 3px 3px yellow;
+  color: rgb(231, 17, 46);
+  font-size: 40px;
+  font-weight: bold;
+  font-family:Arial, Helvetica, sans-serif;
+  background-color: hsl(221, 58%, 50%);
+  background-size: 10px;
+  border-radius:45px 25px;
+  margin-top: 0px;
+  display:block;
+  position: relative;
+}
+.logo span{
+  color: rgb(56, 255, 6);
+  font-weight: bold;
+  font-size: 40px;
+  font-family: sans-serif;
+   
+}
+.logo:hover{
+  transform:scale(1.2);
+  opacity: .67;
+}
+.head{
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-weight: bold;
+}
+
+
+Nav ul {
+  text-align: center;
+  Display: flex;
+  List-style: none;
+  text-decoration: none;
+}
+
+Nav ul li {
+  Margin: 0 15px;
+}
+
+Nav ul li a {
+  Color: #fff;
+  Text-decoration: none;
+  Font-weight: 500;
+}
+
+Nav ul li a:hover {
+  Color: #f1c40f;
+}
+.hero {
+  Background: url(‘https://via.placeholder.com/1200x600’) center/cover no-repeat;
+  Color: #fff;
+  Text-align: center;
+  Padding: 120px 20px;
+}
+
+.hero-content {
+  Background: rgba(0, 0, 0, 0.5);
+  Display: inline-block;
+  Padding: 30px;
+  Border-radius: 10px;
+}
+
+.hero button {
+  Margin-top: 15px;
+  Padding: 10px 20px;
+  Border: none;
+  Background: #f1c40f;
+  Color: #000;
+  Font-weight: bold;
+  Cursor: pointer;
+  Border-radius: 5px;
+}
+
+.hero button:hover {
+  Background: #d4ac0d;
+}
+.why_us{
+  font-weight: bold;
+  margin-right: 250px;
+  background: #063f77;
+  text-align: center;
+  border: #063f77;
+  color: #d40d70;
+  border-radius: 5px;
+}
+
+Section {
+  Padding: 60px 20px;
+  Text-align: center;
+}
+
+.room-container {
+  Display: flex;
+  Flex-wrap: wrap;
+  Justify-content: center;
+  Gap: 20px;
+}
+
+.room-card {
+  Background: #fff;
+  Padding: 15px;
+  Border-radius: 10px;
+  Width: 300px;
+  Box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.room-card img {
+  Width: 100%;
+  Border-radius: 10px;
+}
+
+.gallery-grid {
+  Display: grid;
+  Grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  Gap: 15px;
+}
+
+.gallery-grid img {
+  Width: 100%;
+  Border-radius: 10px;
+}
+
+.contact form {
+  Max-width: 400px;
+  Margin: 20px auto;
+  Display: flex;
+  Flex-direction: column;
+}
+
+.contact input, .contact textarea {
+  Margin: 8px 0;
+  Padding: 10px;
+  Border-radius: 5px;
+  Border: 1px solid #ccc;
+}
+
+.contact button {
+  Padding: 10px;
+  Border: none;
+  Background: #2c3e50;
+  Color: white;
+  Border-radius: 5px;
+  Cursor: pointer;
+}
+
+.contact button:hover {
+  Background: #34495e;
+}
+
+footer {
+  Background: #063f77;
+  Color: white;
+  Text-align: center;
+  position:sticky;
+  Padding: 15px;
+}
+.contact{
+  color: #ccc;
+}
+#contact{
+  color: #84b1df;
+}
+marquee .slider{
+  position :relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 15px;
+  border-top: 5px
+  box-shadow 4px 10px rgba(0,0,0,0.2);
+}
+.photo{
+  background-color: #34495e;
+  width: 50px;
+  padding: 125px;
+  padding-top: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-color: #34495e;
+  border-radius: 10px;
+}
+.slides img{
+  width: 100%;
+  border-radius: 15px;
+}
+
+.gallery{
+  color: #84b1df;
+}
+
+
